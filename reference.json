@@ -1,0 +1,13 @@
+{
+  "default": {
+    "denominator": 12081,
+    "fraction": 0.009270755732141379,
+    "percent": "0.93"
+  },
+  "tiled": {
+    "denominator": 12081,
+    "fraction": 0.04113897856137737,
+    "percent": "4.11"
+  },
+  "tiled_higher": true
+}
